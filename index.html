@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bank Account DashBoard</title>
+
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="app">
+      <!-- Modal -->
+      <div class="modal" id="modal">
+        <div class="modal-content">
+          <h3>Create Account</h3>
+          <input type="text" id="username" placeholder="Enter your name..." />
+          <button type="button" class="btn-green" id="account">
+            Create Account
+          </button>
+        </div>
+      </div>
+
+      <div id="dashboard" style="display: none">
+        <!-- Welcome Banner -->
+        <div class="top-card">
+          <div id="msgBox" class="hidden"></div>
+          <h2 id="welcome">Welcome <span id="name"></span>.</h2>
+          <div class="balance-display" id="balance">$0.00</div>
+        </div>
+
+        <!-- Transaction Controls -->
+        <div class="top-card">
+          <input type="number" id="amount" placeholder="Enter amount..." />
+          <button type="button" class="btn-green" id="deposit">Deposit</button>
+          <button type="button" class="btn-red" id="withdraw">Withdraw</button>
+        </div>
+
+        <!-- Transaction Table -->
+        <div class="transaction-card">
+          <div class="filter-row">
+            <label for="filter">Filter Transactions:</label>
+            <select id="filter">
+              <option value="all">Show All</option>
+              <option value="deposit">Deposits Only</option>
+              <option value="withdraw">Withdrawals Only</option>
+            </select>
+          </div>
+
+          <table id="transactionTable">
+            <thead>
+              <tr>
+                <th>Transaction ID</th>
+                <th>Type</th>
+                <th>Amount</th>
+              </tr>
+            </thead>
+
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <script src="script.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+Bank Account Manager UI
+
+//* #* MAKE CREATE ACCOUNT & LOGIN PAGE
+
+Modal card for create Account
+1. add name
+2. create account button
+
+** later can make login page with option to delete account... using localstorage/indexeddb, or fully backend.
+//
+
+## sidebar
+1. Welcome {name}
+2. Transactions Summary
+-Number of Transactions.
+
+## Balance card
+
+shows Current Balance in $
+updates bal
+
+## Transactions History
+
+table showing
+-column 1: Transaction ID
+-column 2: Type- Deposit or Withdrawal
+-column 3: Amount
+
+
+
+
+
+

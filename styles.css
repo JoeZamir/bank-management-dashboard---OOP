@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f5f4;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.app {
+  width: 100%;
+  max-width: 450px;
+}
+
+h2 {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 350px;
+  text-align: center;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-top: 10px;
+  font-size: 1rem;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  margin-top: 12px;
+  cursor: pointer;
+}
+
+.name {
+  color: #00a651;
+  font-style: italic;
+  font-weight: bold;
+}
+
+.btn-green {
+  background: #00a651;
+  color: white;
+}
+
+.btn-red {
+  background: #d9534f;
+  color: white;
+}
+
+.top-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.balance-display {
+  margin-top: 6px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #00a651;
+}
+
+.transaction-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.filter-row {
+  display: flex;
+  justify-content: end;
+  margin-bottom: 10px;
+}
+
+select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px 5px;
+  border-bottom: 1px solid #eee;
+}
+
+.deposit {
+  color: #00a651;
+  font-weight: bold;
+}
+
+.withdraw {
+  color: #d9534f;
+  font-weight: bold;
+}
+#msgBox {
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  font-weight: 600;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+#msgBox.show {
+  opacity: 1;
+}
+
+.success {
+  background: #d4ffd4;
+  color: #0a5c0a;
+}
+
+.error {
+  background: #ffdada;
+  color: #8a0000;
+}
